@@ -18,3 +18,6 @@
   Benchmark: $25757.73 (+3.03%)  (equal-weight buy-and-hold)
   Cash: $nan
   Closed trades so far: 15
+
+## Intraday check -- 2026-12-02 10:30 EST
+  EXIT PG: 36 sh @ $173.06 (intraday_target), P&L $+530.46 (+2.94R)
