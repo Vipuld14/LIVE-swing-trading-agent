@@ -2,25 +2,7 @@
   "cash": NaN,
   "initial_capital": 25000,
   "last_run_date": "2026-11-02",
-  "open_positions": {
-    "PFE": {
-      "ticker": "PFE",
-      "shares": 197,
-      "entry_price": 29.56999969482422,
-      "entry_date": "2026-10-15",
-      "stop_price": 28.444524288115836,
-      "initial_stop_price": 28.444524288115836,
-      "target_price": 32.38368821159518,
-      "signal_type": "breakout",
-      "max_holding_days": 15,
-      "use_trailing_stop": false,
-      "trail_distance": 1.1254754067083834,
-      "trailing_activation_price": Infinity,
-      "highest_price": 29.56999969482422,
-      "trailing_active": false,
-      "days_held": 12
-    }
-  },
+  "open_positions": {},
   "pending_entries": {
     "KO": {
       "ticker": "KO",
@@ -239,6 +221,18 @@
       "exit_reason": "intraday_target",
       "pnl": 530.4600219726562,
       "r_multiple": 2.941258403882509
+    },
+    {
+      "ticker": "PFE",
+      "signal_type": "breakout",
+      "entry_date": "2026-10-15",
+      "exit_date": "2026-12-03",
+      "shares": 197,
+      "entry_price": 29.56999969482422,
+      "exit_price": 28.135000228881836,
+      "exit_reason": "intraday_stop",
+      "pnl": -282.6948947906494,
+      "r_multiple": -1.275016279688642
     }
   ],
   "equity_history": [

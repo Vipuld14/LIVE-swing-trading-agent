@@ -21,3 +21,6 @@
 
 ## Intraday check -- 2026-12-02 10:30 EST
   EXIT PG: 36 sh @ $173.06 (intraday_target), P&L $+530.46 (+2.94R)
+
+## Intraday check -- 2026-12-03 12:04 EST
+  EXIT PFE: 197 sh @ $28.14 (intraday_stop), P&L $-282.69 (-1.28R)
